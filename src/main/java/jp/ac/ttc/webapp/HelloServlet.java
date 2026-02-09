@@ -11,6 +11,6 @@ public class HelloServlet extends HttpServlet {
 	protected void doGet(HttpServletRequest req, HttpServletResponse res)
 			throws IOException, ServletException {
 		res.setContentType("text/html; charset=utf-8");
-		res.getWriter().write("<h1>Hello, world</h1>");
+		res.getWriter().write("<h1>Hello, Jenkins!!!</h1>");
 	}
 }
